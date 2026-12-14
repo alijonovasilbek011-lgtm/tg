@@ -725,3 +725,163 @@ button {
     padding: 8px;
   }
 }
+
+
+
+
+
+/* RED TELEGRAM THEME */
+
+:root {
+  color-scheme: dark;
+}
+
+.telegram {
+  background: #190d10;
+}
+
+.sidebar {
+  background: #211014;
+  border-right-color: #48202a;
+}
+
+.sidebar-top {
+  background: #211014;
+}
+
+.search-box {
+  background: #351820;
+}
+
+.search-box:focus-within {
+  border-color: #e63950;
+}
+
+.edit-btn {
+  color: #ff5268;
+}
+
+.icon-btn:hover {
+  background: #48202a;
+}
+
+.chat-tabs {
+  border-bottom-color: #48202a;
+}
+
+.tab:hover {
+  background: #48202a;
+}
+
+.active-tab,
+.chat-item.selected {
+  background: #922b3d;
+  color: white;
+}
+
+.chat-item:hover {
+  background: #351820;
+}
+
+.unread,
+.floating-edit {
+  background: #e63950;
+}
+
+.floating-edit:hover {
+  background: #ff5268;
+}
+
+.side-menu {
+  background: #30151d;
+}
+
+.menu-profile {
+  border-bottom-color: #572431;
+}
+
+.my-avatar {
+  background: #e63950;
+}
+
+.menu-item:hover {
+  background: #572431;
+}
+
+.chat-window {
+  background-color: #190d10;
+  background-image:
+    radial-gradient(circle at 20% 20%, #51202b 0%, transparent 30%),
+    radial-gradient(circle at 80% 80%, #351720 0%, transparent 30%);
+}
+
+.chat-header {
+  background: #211014;
+  border-bottom-color: #48202a;
+}
+
+.header-user-info span {
+  color: #ff5268;
+}
+
+.other-message {
+  background: #351820;
+}
+
+.my-message {
+  background: #922b3d;
+}
+
+.my-message .message-meta svg {
+  color: #ff9aa8;
+}
+
+.scroll-down {
+  background: #48202a;
+}
+
+.message-composer {
+  background: #29151b;
+}
+
+.send-btn {
+  background: #e63950;
+}
+
+.send-btn:hover {
+  background: #ff5268;
+}
+
+.emoji-panel {
+  background: #30151d;
+}
+
+.emoji-panel button:hover {
+  background: #572431;
+}
+
+.info-panel {
+  background: #211014;
+  border-left-color: #48202a;
+}
+
+.info-header {
+  border-bottom-color: #48202a;
+}
+
+.info-profile {
+  border-bottom-color: #48202a;
+}
+
+.info-profile span {
+  color: #ff5268;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #922b3d;
+}
+
+.chat-list::-webkit-scrollbar-thumb,
+.message-list::-webkit-scrollbar-thumb {
+  background: #922b3d;
+}
